@@ -14,7 +14,7 @@ function App() {
     setLoading(true);
 
     try {
-      const res = await fetch("aibot-production-e552.up.railway.app", {
+      const res = await fetch("https://aibot-production-e552.up.railway.app/chat", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
