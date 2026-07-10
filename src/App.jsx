@@ -14,7 +14,7 @@ function App() {
     setLoading(true);
 
     try {
-      const res = await fetch("https://aibot-production-e552.up.railway.app/chat", {
+      const res = await fetch("https://ai-bot-ashy-eight.vercel.app/chat", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
